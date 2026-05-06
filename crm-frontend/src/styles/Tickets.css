@@ -1,0 +1,127 @@
+.tickets-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tickets-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ticket-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  padding: 1.5rem;
+  min-width: 0;
+}
+
+.ticket-card:hover { transform: translateY(-3px); box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.1); }
+
+.ticket-main {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.ticket-status-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 0.5rem;
+  flex-shrink: 0;
+}
+
+.ticket-content-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.ticket-header h3 { font-size: 1.25rem; font-weight: 800; color: var(--primary); word-break: break-word; }
+
+.priority-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.p-0 { background-color: #f1f5f9; color: #64748b; }
+.p-1 { background-color: #e0f2fe; color: #0ea5e9; }
+.p-2 { background-color: #fef3c7; color: #d97706; }
+.p-3 { background-color: #fee2e2; color: #ef4444; }
+
+.ticket-desc { color: #475569; font-size: 0.95rem; line-height: 1.5; word-break: break-word; }
+
+.ticket-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ticket-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1.25rem;
+  border-top: 1px solid #f1f5f9;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #f8fafc;
+  color: var(--primary);
+  padding: 8px 16px;
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.action-btn:hover { background: var(--accent); color: var(--primary); }
+
+@media (max-width: 640px) {
+  .ticket-main { gap: 1rem; }
+  .ticket-meta { gap: 0.75rem; }
+  .action-btn { width: 100%; justify-content: center; }
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  gap: 1.5rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.text-orange { color: #f97316; }
+.text-blue { color: #3b82f6; }
+.text-green { color: #22c55e; }

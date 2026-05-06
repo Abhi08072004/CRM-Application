@@ -1,0 +1,171 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.welcome-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.welcome-text h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+}
+
+.welcome-text p { color: #64748b; font-size: 1.1rem; }
+
+.date-display {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--white);
+  padding: 0.75rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  font-weight: 600;
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.stat-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+  min-width: 0;
+}
+
+.stat-card:hover { transform: translateY(-5px); }
+
+.stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-icon.blue { background-color: #e0f2fe; color: #0ea5e9; }
+.stat-icon.green { background-color: #f0fdf4; color: #22c55e; }
+.stat-icon.purple { background-color: #f5f3ff; color: #8b5cf6; }
+.stat-icon.orange { background-color: #fff7ed; color: #f97316; }
+
+.stat-info {
+  overflow: hidden;
+  min-width: 0;
+}
+
+.stat-label { color: #64748b; font-size: 0.875rem; font-weight: 500; margin-bottom: 0.25rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat-value { font-size: 1.75rem; font-weight: 800; color: var(--primary); }
+.stat-trend { font-size: 0.75rem; color: #22c55e; font-weight: 600; display: block; }
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.chart-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  min-width: 0;
+  width: 100%;
+}
+
+.chart-card h3 { margin-bottom: 1.5rem; font-size: 1.1rem; color: var(--primary); }
+
+.recent-activity h3 { margin-bottom: 1.5rem; font-size: 1.1rem; color: var(--primary); }
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+  background: #f8fafc;
+}
+
+.activity-item:hover { transform: translateX(5px); background: #f1f5f9; }
+
+.activity-item.info { border-left-color: #0ea5e9; }
+.activity-item.success { border-left-color: #22c55e; }
+.activity-item.warning { border-left-color: #f97316; }
+
+.activity-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.activity-icon.info { background-color: #e0f2fe; color: #0ea5e9; }
+.activity-icon.success { background-color: #f0fdf4; color: #22c55e; }
+.activity-icon.warning { background-color: #fff7ed; color: #f97316; }
+
+.activity-info { flex: 1; min-width: 0; }
+.activity-title { font-size: 0.95rem; font-weight: 700; color: var(--primary); margin-bottom: 0.15rem; }
+.activity-msg { font-size: 0.85rem; color: #64748b; margin-bottom: 0.4rem; line-height: 1.4; }
+.activity-time { font-size: 0.75rem; color: #94a3b8; font-weight: 600; display: block; }
+
+.empty-activity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  color: #94a3b8;
+  gap: 1rem;
+  text-align: center;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.status-badge.pending { background-color: #fff7ed; color: #f97316; }
+.status-badge.success { background-color: #f0fdf4; color: #22c55e; }
+
+@media (max-width: 640px) {
+  .welcome-text h2 { font-size: 1.5rem; }
+  .welcome-text p { font-size: 0.95rem; }
+  .stat-value { font-size: 1.5rem; }
+}
